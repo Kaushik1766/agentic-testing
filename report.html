@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Page Tests Report</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            background-color: #f5f5f5;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background-color: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #6a1b9a;
+            border-bottom: 2px solid #6a1b9a;
+            padding-bottom: 10px;
+        }
+        .test-section {
+            margin-bottom: 30px;
+            padding: 15px;
+            border: 1px solid #e0e0e0;
+            border-radius: 5px;
+        }
+        h2 {
+            color: #4a148c;
+            margin-top: 0;
+        }
+        .screenshot {
+            margin: 15px 0;
+            text-align: center;
+        }
+        .screenshot img {
+            max-width: 100%;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        .description {
+            margin: 15px 0;
+            line-height: 1.6;
+            color: #333;
+        }
+        .status {
+            display: inline-block;
+            padding: 5px 10px;
+            border-radius: 4px;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+        .pass {
+            background-color: #c8e6c9;
+            color: #2e7d32;
+        }
+        .fail {
+            background-color: #ffcdd2;
+            color: #c62828;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Login Page Tests Report</h1>
+        
+        <div class="test-section">
+            <h2>Test 1: Login button should get enabled on valid email and password</h2>
+            <p class="description">This test verifies that the login button becomes enabled when valid email and password are entered.</p>
+            <div class="screenshot">
+                <img src="screenshots-1770808483/test1.png" alt="Test 1 Screenshot">
+            </div>
+            <div class="status pass">PASS</div>
+        </div>
+        
+        <div class="test-section">
+            <h2>Test 2: Login button should get disabled on invalid email and empty password</h2>
+            <p class="description">This test verifies that the login button remains disabled when invalid email and empty password are entered.</p>
+            <div class="screenshot">
+                <img src="screenshots-1770808483/test3.png" alt="Test 2 Screenshot">
+            </div>
+            <div class="status pass">PASS</div>
+        </div>
+        
+        <div class="test-section">
+            <h2>Test 3: System should login on credentials kaushik@a.com 123</h2>
+            <p class="description">This test verifies that the system successfully logs in with the provided credentials.</p>
+            <div class="screenshot">
+                <img src="screenshots-1770808483/test2.png" alt="Test 3 Screenshot">
+            </div>
+            <div class="status pass">PASS</div>
+        </div>
+    </div>
+</body>
+</html>

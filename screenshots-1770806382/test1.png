@@ -1,0 +1,18 @@
+- main [ref=e3]:
+  - generic [ref=e5]:
+    - img "image" [ref=e7]
+    - generic [ref=e9]:
+      - heading "Welcome Back" [level=2] [ref=e10]
+      - paragraph [ref=e11]: Welcome back, please sign in to your account
+      - generic [ref=e12]:
+        - generic [ref=e14]:
+          - textbox "Email" [ref=e15]: kaushik@a.com
+          - generic: Email
+        - generic [ref=e18]:
+          - textbox "Password" [active] [ref=e21]: "123"
+          - generic: Password
+        - button "Login" [ref=e24] [cursor=pointer]
+      - paragraph [ref=e26]:
+        - text: Don't have an account?
+        - link "Sign up" [ref=e27] [cursor=pointer]:
+          - /url: /signup

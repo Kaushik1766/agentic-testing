@@ -1,0 +1,4 @@
+login page-
+1. login button should get enabled on valid email and password
+2. login button should get disabled on invalid email and empty password
+3. system should login on credentials kaushik@a.com 123

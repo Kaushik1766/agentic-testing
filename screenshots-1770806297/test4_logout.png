@@ -1,0 +1,18 @@
+- main [ref=e3]:
+  - generic [ref=e113]:
+    - img "image" [ref=e115]
+    - generic [ref=e117]:
+      - heading "Welcome Back" [level=2] [ref=e118]
+      - paragraph [ref=e119]: Welcome back, please sign in to your account
+      - generic [ref=e120]:
+        - generic [ref=e122]:
+          - textbox "Email" [ref=e123]
+          - generic: Email
+        - generic [ref=e126]:
+          - textbox "Password" [ref=e129]
+          - generic: Password
+        - button "Login" [disabled] [ref=e132]
+      - paragraph [ref=e134]:
+        - text: Don't have an account?
+        - link "Sign up" [ref=e135] [cursor=pointer]:
+          - /url: /signup

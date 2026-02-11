@@ -1,0 +1,69 @@
+- main [ref=e3]:
+  - generic [ref=e28]:
+    - generic [ref=e30]:
+      - generic [ref=e31]:
+        - button "" [ref=e33] [cursor=pointer]:
+          - generic [ref=e34]: 
+        - generic [ref=e35] [cursor=pointer]:
+          - img "logo" [ref=e36]
+          - heading "1337Park" [level=1] [ref=e37]
+      - generic [ref=e38]:
+        - generic [ref=e39]:
+          - generic [ref=e40]: 
+          - paragraph [ref=e41]: kaushik@a.com
+        - button " Logout" [ref=e43] [cursor=pointer]:
+          - generic [ref=e44]: 
+          - generic [ref=e45]: Logout
+    - generic [ref=e46]:
+      - generic [ref=e47]:
+        - heading "User Vehicles" [level=1] [ref=e48]
+        - heading "Manage your registered vehicles and parking" [level=2] [ref=e49]
+      - generic [ref=e50]:
+        - heading "Register Vehicle" [level=3] [ref=e51]
+        - generic [ref=e52]:
+          - generic [ref=e53]:
+            - generic [ref=e54]:
+              - textbox "Number Plate" [ref=e55]
+              - generic: Number Plate
+            - generic [ref=e56]:
+              - generic [ref=e57] [cursor=pointer]:
+                - combobox "Please select your vehicle type" [ref=e58]
+                - button "dropdown trigger" [ref=e59]:
+                  - img [ref=e61]
+              - generic: Vehicle Type
+          - button "Register Vehicle" [disabled] [ref=e64]
+      - generic [ref=e65]:
+        - generic [ref=e67]:
+          - generic [ref=e68]:
+            - generic [ref=e69]:
+              - img [ref=e71]:
+                - img [ref=e72]
+              - generic [ref=e74]:
+                - paragraph [ref=e75]: Twowheeler
+                - heading "up32as1232" [level=3] [ref=e76]
+            - button "" [ref=e78] [cursor=pointer]:
+              - generic [ref=e79]: 
+          - generic [ref=e80]:
+            - generic [ref=e81]:
+              - paragraph [ref=e82]: Slot 1
+              - paragraph [ref=e83]: Floor 1, Advant
+            - button "Park" [ref=e85] [cursor=pointer]:
+              - generic [ref=e86]: Park
+        - generic [ref=e88]:
+          - generic [ref=e89]:
+            - generic [ref=e90]:
+              - img [ref=e92]:
+                - img [ref=e93]
+              - generic [ref=e95]:
+                - paragraph [ref=e96]: Twowheeler
+                - heading "up32as1234" [level=3] [ref=e97]
+            - button "" [ref=e99] [cursor=pointer]:
+              - generic [ref=e100]: 
+          - generic [ref=e101]:
+            - generic [ref=e102]:
+              - paragraph [ref=e103]: Slot 1
+              - paragraph [ref=e104]: Floor 1, Advant
+            - button "Park" [ref=e106] [cursor=pointer]:
+              - generic [ref=e107]: Park
+      - generic:
+        - alertdialog
